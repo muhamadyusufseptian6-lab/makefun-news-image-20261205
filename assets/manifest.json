@@ -1,0 +1,79 @@
+{
+  "narang.jpg": {
+    "title": "File:XIX Commonwealth Games-2010 Delhi Gagan Narang won the Gold medal in (Men's) Shooting Rifle 50m pairs (cropped).jpg",
+    "license": "GODL-India",
+    "bytes": 130400,
+    "size": [
+      960,
+      960
+    ],
+    "format": "JPEG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/XIX_Commonwealth_Games-2010_Delhi_Gagan_Narang_won_the_Gold_medal_in_%28Men%E2%80%99s%29_Shooting_Rifle_50m_pairs_%28cropped%29.jpg/960px-XIX_Commonwealth_Games-2010_Delhi_Gagan_Narang_won_the_Gold_medal_in_%28Men%E2%80%99s%29_Shooting_Rifle_50m_pairs_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "gonzalez.jpg": {
+    "title": "File:Edmundo González Urrutia.jpg",
+    "license": "CC BY-SA 2.0",
+    "bytes": 2232026,
+    "size": [
+      2736,
+      3714
+    ],
+    "format": "JPEG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Edmundo_Gonz%C3%A1lez_Urrutia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "gaza.jpg": {
+    "title": "File:Flooded tents of displaced Palestinians due to heavy rain in Deir el-Balah, Gaza Strip.jpg",
+    "license": "CC BY-SA 3.0 igo",
+    "bytes": 226977,
+    "size": [
+      960,
+      640
+    ],
+    "format": "JPEG",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Flooded_tents_of_displaced_Palestinians_due_to_heavy_rain_in_Deir_el-Balah%2C_Gaza_Strip.jpg/960px-Flooded_tents_of_displaced_Palestinians_due_to_heavy_rain_in_Deir_el-Balah%2C_Gaza_Strip.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "flag-usa.png": {
+    "title": "File:Flag of the United States.svg",
+    "license": "public domain (flag)",
+    "bytes": 2702,
+    "size": [
+      250,
+      132
+    ],
+    "format": "PNG",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20the%20United%20States.svg?width=160"
+  },
+  "flag-india.png": {
+    "title": "File:Flag of India.svg",
+    "license": "public domain (flag)",
+    "bytes": 6265,
+    "size": [
+      250,
+      167
+    ],
+    "format": "PNG",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20India.svg?width=160"
+  },
+  "flag-venezuela.png": {
+    "title": "File:Flag of Venezuela.svg",
+    "license": "public domain (flag)",
+    "bytes": 3433,
+    "size": [
+      250,
+      167
+    ],
+    "format": "PNG",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Venezuela.svg?width=160"
+  },
+  "flag-palestine.png": {
+    "title": "File:Flag of Palestine.svg",
+    "license": "public domain (flag)",
+    "bytes": 896,
+    "size": [
+      250,
+      125
+    ],
+    "format": "PNG",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag%20of%20Palestine.svg?width=160"
+  }
+}
